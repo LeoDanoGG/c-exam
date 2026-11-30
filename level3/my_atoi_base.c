@@ -9,6 +9,7 @@ int	my_atoi_base(const char *str, int str_base)
 {
 	const char *hex = {"0123456789abcdef"};
 	int i = 0, nbr = 0, sign = 1, c = str[i];
+	if (str_base < 2 || str_base > 16) return 0;
 	if (*str == '-')
 	{
 		sign = -1;
@@ -26,8 +27,8 @@ int	my_atoi_base(const char *str, int str_base)
 	return (nbr * sign);
 }
 
-// #include <stdio.h>
-// int main(void)
-// {
-// 	return (printf("%d\n", my_atoi_base("-19", 8)), 0);
-// }
+#include <stdio.h>
+int main(void)
+{
+	return (printf("%d\n", my_atoi_base("-19", 10)), 0);
+}
