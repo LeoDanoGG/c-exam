@@ -5,7 +5,7 @@
 
 #include <unistd.h> // <io.h> in Windows OS
 
-void	print_letter(char c, int times)
+static void	print_letter(char c, int times)
 {
 	for (size_t i = 0; (int)i < times; i++)
 	{

@@ -3,7 +3,7 @@
 
 #include <unistd.h> // <io.h> in Windows OS
 
-int	slen(char *str)
+static int	my_slen(char *str)
 {
 	int n = 0;
 	while (str[n]) n++;
@@ -14,7 +14,7 @@ int main(int argc, char **argv)
 {
 	if (argc == 2)
 	{
-		int n = slen(argv[1]);
+		int n = my_slen(argv[1]);
 		while (n-- > 0) write(1, &(argv[1][n]), 1);
 	}
 	return (write(1, "\n", 1), 0);
