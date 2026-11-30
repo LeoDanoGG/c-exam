@@ -26,8 +26,8 @@ int	my_atoi_base(const char *str, int str_base)
 	return (nbr * sign);
 }
 
-#include <stdio.h>
-int main(void)
-{
-	return (printf("%d\n", my_atoi_base("-19", 8)), 0);
-}
+// #include <stdio.h>
+// int main(void)
+// {
+// 	return (printf("%d\n", my_atoi_base("-19", 8)), 0);
+// }
