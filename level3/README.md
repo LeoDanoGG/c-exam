@@ -1,0 +1,15 @@
+# Level 2
+
+| Exercise | Description |
+|:---:|:---|
+| [`placeholder`](.c) | . |
+| [`spacing`](spacing.c) | Prints the `string` trimming the spaces between words and putting only one space (`   Hello   world` -> `Hello world`). |
+| [`expand`](expand.c) | Prints the `string` trimming the spaces between words and putting three spaces between words (`   Hello   world` -> `Hello   world`). |
+| [`my_aoti_base`](my_atoi_base.c) | Casts a string number into a integer (`"123"` -> `123`). |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
