@@ -1,3 +1,6 @@
+// Casts a string number into an integer
+// It takes a base for the returned integer between 2-16
+
 static char	to_lower(char c)
 {
 	if (c >= 'A' && c <= 'Z')
@@ -27,8 +30,8 @@ int	my_atoi_base(const char *str, int str_base)
 	return (nbr * sign);
 }
 
-#include <stdio.h>
-int main(void)
-{
-	return (printf("%d\n", my_atoi_base("-19", 10)), 0);
-}
+// #include <stdio.h>
+// int main(void)
+// {
+// 	return (printf("%d\n", my_atoi_base("-19", 10)), 0);
+// }
