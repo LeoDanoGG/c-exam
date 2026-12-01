@@ -1,4 +1,5 @@
 // Returns the size of a linked list t_list
+// If the list pointer is NULL, it returns 0
 
 #include "my_list.h"
 

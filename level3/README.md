@@ -8,7 +8,7 @@
 | [`my_aoti_base`](my_atoi_base.c) | Casts a string number into an integer with a base (`"123" base: 10` -> `123`). |
 | [`my_list.h`](my_list.h)/[`my_list_size`](my_list_size.c) | Returns the size of a linked list `t_list`. |
 | [`my_range`](my_range.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included. |
-| [`placeholder`](.c) | . |
+| [`my_rrange`](my_rrange.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included in reverse order. |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |

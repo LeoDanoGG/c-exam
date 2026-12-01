@@ -1,3 +1,8 @@
+// Fills a int pointer with numbres from end to start included
+// It allocates memory for (end - start + 1) gaps
+// If the int pointer fails in the malloc(), it returns NULL
+// If end is smaller than start, it returns NULL
+
 #include <stdlib.h> // for malloc()
 
 int     *my_rrange(int start, int end)
