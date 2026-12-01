@@ -1,15 +1,16 @@
-unsigned int mcd(unsigned int a, unsigned int b)
+static unsigned int gcd(unsigned int a, unsigned int b)
 {
-	unsigned int rest = -1;
-	if (a > b && rest)
+	unsigned int rest = 0;
+    if (a == b) return a;
+	else if (a > b)
 	{
-		rest = a % b;
-		if (rest) mcd(b, rest);
+        if ((a % b) == 0) return b;
+		return gcd(b, a % b);
 	}
-	if (a < b && rest)
+	else if (b > a)
 	{
-		rest = b % a;
-		if (rest) mcd(a, rest);
+        if ((b % a) == 0) return a;
+		return gcd(a, b % a);
 	}
 	return rest;
 }
@@ -17,7 +18,7 @@ unsigned int mcd(unsigned int a, unsigned int b)
 unsigned int    lcm(unsigned int a, unsigned int b)
 {
 	if (!a || !b) return 0;
-	return (a * b) / mcd(a, b);
+	return (a * b) / gcd(a, b);
 }
 
 #include <stdio.h>

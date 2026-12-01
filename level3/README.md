@@ -10,6 +10,10 @@
 | [`my_range`](my_range.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included. |
 | [`my_rrange`](my_rrange.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included in reverse order. |
 | [`hiden`](hiden.c) | Returns `1` if the first `string` is hiden in the secnd `string` in order of they appear in the first `string` (`"bk", "burguer king"` -> `1\n`). |
-| [`lowest common multiple`](lcm.c) | Returns the lowest common multiple between two unsigned integers passed as arguments to the function (`18, 12` -> `36`). |
+| [`Lowest Common Multiple`](lcm.c) | Returns the lowest common multiple between two unsigned integers passed as arguments to the function (`18, 12` -> `36`). |
+| [`Greatest Common Divisor`](gcd.c) | . |
+| [`arg_count`](arg_count.c) | Prints the number of arguments passed to the console. |
+| [`placeholder`](.c) | . |
+| [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
