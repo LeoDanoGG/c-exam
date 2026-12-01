@@ -1,3 +1,10 @@
+// Searches the first string in the second string passed as arguments
+// If the chars of the first string appears in order
+// in the second, it prints 1 and a newline
+// If there are not all the chars, or are in
+// a differente order, it prints 0 and a newline
+// If the number of arguments is not 2, it prints only a newline
+
 #include <unistd.h>
 
 int main(int argc, char **argv)

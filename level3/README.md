@@ -9,7 +9,7 @@
 | [`my_list.h`](my_list.h)/[`my_list_size`](my_list_size.c) | Returns the size of a linked list `t_list`. |
 | [`my_range`](my_range.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included. |
 | [`my_rrange`](my_rrange.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included in reverse order. |
-| [`contains`](contains.c) | . |
-| [`placeholder`](.c) | . |
+| [`hiden`](hiden.c) | Returns `1` if the first `string` is hiden in the secnd `string` in order of they appear in the first `string` (`"bk", "burguer king"` -> `1\n`). |
+| [`lowest common multiple`](lcm.c) | Returns the lowest common multiple between two unsigned integers passed as arguments to the function (`18, 12` -> `36`). |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
