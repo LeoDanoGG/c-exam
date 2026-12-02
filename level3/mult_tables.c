@@ -1,3 +1,8 @@
+// Prints the multiplication table of the number
+// passed as argument to the console
+// It prints the multiplication until x 9
+// If the number of arguments is not 1, it prints only a newline
+
 #include <unistd.h> // <io.h> in Windows OS
 
 static int my_atoi(char *str)
