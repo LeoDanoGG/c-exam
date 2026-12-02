@@ -1,6 +1,6 @@
 // Prints all the strings passed as arguments to the console
 // putting all the letters of each word in lowercase,
-// and the last letter or single letters between spaces in uppercase
+// and the last letter of each word or single letters between spaces in uppercase
 // If the number of arguments is not at least 1, it prints only a newline
 
 #include <unistd.h> // <io.h> in Windows OS

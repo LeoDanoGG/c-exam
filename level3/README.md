@@ -14,6 +14,6 @@
 | [`gcd`](gcd.c) | Returns the greatest common divisor between two unsigned integers passed as arguments to the function (`18, 12` -> `6`). |
 | [`arg_count`](arg_count.c) | Prints the number of arguments passed to the console. |
 | [`print_hex`](print_hex.c) | Prints a number on hexadecimal format (`15` -> `f`). |
-| [`reverse_capitalizer`](reverse_capitalizer.c) | Prints each `string` passed as argument to the console in lowercase, except the last letter or single letters between spaces. |
-| [`capitalizer`](capitalizer.c) | . |
-| [`placeholder`](.c) | . |
+| [`capitalizer`](capitalizer.c) | Prints each `string` passed as argument to the console in lowercase, except the first letter of each word or single letters between spaces. |
+| [`reverse_capitalizer`](reverse_capitalizer.c) | Prints each `string` passed as argument to the console in lowercase, except the last letter of each word or single letters between spaces. |
+| [`mult_tables`](mult_tables.c) | Prints the multiplication table (until `9`) for the `integer` passed as argument to the console. |
