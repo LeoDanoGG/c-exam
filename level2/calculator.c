@@ -42,7 +42,7 @@ int	main(int argc, char **argv)
 {
 	if (argc == 4)
 	{
-		int num1 = my_atoi(argv[1]), num2 = my_atoi(argv[3]);
+		long long num1 = my_atoi(argv[1]), num2 = my_atoi(argv[3]);
 		long long result = 0;
 		char op = *argv[2];
 		if (op == '+') result = num1 + num2;

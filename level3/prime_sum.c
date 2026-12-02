@@ -2,20 +2,13 @@
 
 static int	my_atoi(char *str)
 {
-	int	n = 0, sign = 1;
-	if (*str == '+') str++;
-	if (*str == '+' || *str == '-')
-	{
-		if (*str == '-') sign = -1;
-		if (str[1] == '-' || str[1] == '+') return 0;
-		str++;
-	}
+	int	n = 0;
 	while (*str >= '0' && *str <= '9')
 	{
 		n = n * 10 + (*str - '0');
 		str++;
 	}
-	return n * sign;
+	return n;
 }
 
 static int is_prime(int n)
@@ -40,7 +33,7 @@ static void my_itoa(long long num)
 int main(int argc, char **argv)
 {
     int i = 2, count = 0, limit = my_atoi(argv[1]);
-    if (argc == 2 || limit <= 1)
+    if (argc == 2 || limit >= 2)
     {
         while (i <= limit)
         {

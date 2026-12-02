@@ -1,3 +1,6 @@
+// Returns the minimun common multiple between two unsigned numbers passed as arguments
+// If any of the arguments is 0, it returns o
+
 static unsigned int gcd(unsigned int a, unsigned int b)
 {
 	unsigned int rest = 0;
@@ -18,11 +21,11 @@ static unsigned int gcd(unsigned int a, unsigned int b)
 unsigned int    lcm(unsigned int a, unsigned int b)
 {
 	if (!a || !b) return 0;
-	return (a * b) / gcd(a, b);
+	return ((unsigned long long) a * b / gcd(a, b));
 }
 
-#include <stdio.h>
-int main(void)
-{
-	return (printf("%d\n", lcm(18, 12)), 0);
-}
+// #include <stdio.h>
+// int main(void)
+// {
+// 	return (printf("%d\n", lcm(18, 12)), 0);
+// }

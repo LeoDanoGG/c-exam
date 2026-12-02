@@ -8,7 +8,7 @@
 int     *my_range(int start, int end)
 {
     if (end < start) return NULL;
-    long i = 0, size = (long)end - start + 1;
+    long long i = 0, size = (long)end - start + 1;
     int *lst = malloc(sizeof(int) * size);
     if (!lst) return NULL;
     while (i < size)

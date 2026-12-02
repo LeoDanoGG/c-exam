@@ -1,4 +1,9 @@
-#include <unistd.h>
+// Prints the greatest common divisor between two unsigned numbers
+// passed as agruments to the console
+// If any number is 0 or below, it prints 0
+// If the number of arguments is not 2, it prints only a newline
+
+#include <unistd.h> // <io.h> in Windows OS
 
 static unsigned int gcd(unsigned int a, unsigned int b)
 {

@@ -3,7 +3,7 @@
 
 #include <unistd.h> // <io.h> in Windows OS
 
-static void my_putnbr(int nbr)
+static void my_putnbr(long long nbr)
 {
     if (nbr > 9) my_putnbr(nbr / 10);
     int n = (nbr % 10) + '0';

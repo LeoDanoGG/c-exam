@@ -9,11 +9,11 @@
 | [`my_list.h`](my_list.h)/[`my_list_size`](my_list_size.c) | Returns the size of a linked list `t_list`. |
 | [`my_range`](my_range.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included. |
 | [`my_rrange`](my_rrange.c) | Returns an integer pointer (`int *`) with the values from `start` to `end` included in reverse order. |
-| [`hiden`](hiden.c) | Returns `1` if the first `string` is hiden in the secnd `string` in order of they appear in the first `string` (`"bk", "burguer king"` -> `1\n`). |
-| [`Lowest Common Multiple`](lcm.c) | Returns the lowest common multiple between two unsigned integers passed as arguments to the function (`18, 12` -> `36`). |
-| [`Greatest Common Divisor`](gcd.c) | . |
+| [`hiden`](hiden.c) | Returns `1` if the first `string` is hiden in the secnd `string` in order of they appear in the first `string` (`"bk", "burguer king"` -> `1`). |
+| [`lcm`](lcm.c) | Returns the lowest common multiple between two unsigned integers passed as arguments to the function (`18, 12` -> `36`). |
+| [`gcd`](gcd.c) | Returns the greatest common divisor between two unsigned integers passed as arguments to the function (`18, 12` -> `6`). |
 | [`arg_count`](arg_count.c) | Prints the number of arguments passed to the console. |
-| [`placeholder`](.c) | . |
-| [`placeholder`](.c) | . |
-| [`placeholder`](.c) | . |
+| [`print_hex`](print_hex.c) | Prints a number on hexadecimal format (`15` -> `f`). |
+| [`reverse_capitalizer`](reverse_capitalizer.c) | Prints each `string` passed as argument to the console in lowercase, except the last letter or single letters between spaces. |
+| [`capitalizer`](capitalizer.c) | . |
 | [`placeholder`](.c) | . |
