@@ -36,8 +36,7 @@ static int	my_atoi(char *str)
 static void my_itoa(long long num)
 {
 	long long n = num;
-	if (num > 9)
-		my_itoa(num / 10);
+	if (num > 9) my_itoa(num / 10);
 	n = (num % 10) + '0';
 	write(1, &n, 1);
 }

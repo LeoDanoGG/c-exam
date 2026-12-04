@@ -7,7 +7,7 @@
 | [`snake_to_camel`](snake_to_camel.c) | Changes the format of the `string` passed as the first argumento to the console from sake_case to lowerCamelCase (`hello_world` -> `helloWorld`). |
 | [`calculator`](calculator.c) | Performs basic operations on the arguments passed via the console (a + b, a - b, a * b, a / b, a % b). |
 | [`is_power_of_2`](is_power_of_2.c) | Checks if the argument is a power of 2 . |
-| [`my_atoi`](my_atoi.c) | Converts the value of a number from `string` to an `integer` (`"123"` -> `123`). |
+| [`my_atoi`](my_atoi.c) | Converts the value of a number from `string` to an `integer` (`"123"` -> `123` / `"-123"` -> `-123`). |
 | [`my_strcmp`](my_strcmp.c) | Compares two `strings` and returns the difference betwen both on first different `char`. |
 | [`my_strcspn`](my_strcspn.c) | Measures the length of a `string` and returns the length up to the first match of the second `string`. |
 | [`my_strspn`](my_strspn.c) | Measures the length of a `string` and returns the length while there is a match of the second `string`. |
