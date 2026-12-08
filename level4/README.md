@@ -5,9 +5,9 @@
 | [`flood_path.h`](flood_path.h)/[`flood_fill`](flood_fill.c) | Replaces with `F` every cell in the matrix connected horizontally or vertically to the `begin` (`{x, y}`) that shares its character. |
 | [`prime_factor`](prime_factor.c) | Prints the sequence of prime factors of the unsigned number passed as argument to the console (`12` -> `2*2*3`). |
 | [`my_itoa`](my_itoa.c) | Converts the value of a number from `integer` to `string` (`123` -> `"123"` / `-123` -> `"-123"`). |
-| [`placeholder`](.c) | . |
-| [`placeholder`](.c) | . |
-| [`placeholder`](.c) | . |
+| [`my_list.h`](my_list.h)/[`my_list_foreach`](my_list_foreach.c) | Takes a linked list and executes the function passed as argument in every node. |
+| [`my_list.h`](my_list.h)/[`my_list_remove_if`](my_list_remove_if.c) | Takes a linked list and removes the nodes that are equal to a reference value. |
+| [`my_split`](my_split.c) | Takes a `string` and trims every section of it based on the control `char`. |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |

@@ -1,0 +1,13 @@
+// Takes a linked list and executes 'f' in every node
+
+#include "my_list.h"
+
+void ft_list_foreach(t_list *begin_list, void (*f)(void *))
+{
+    t_list *curr = begin_list;
+    while (curr)
+    {
+        f(curr->data);
+        curr = curr->next;
+    }
+}
