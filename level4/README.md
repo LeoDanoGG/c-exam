@@ -8,7 +8,7 @@
 | [`my_list.h`](my_list.h)/[`my_list_foreach`](my_list_foreach.c) | Takes a linked list and executes the function passed as argument in every node. |
 | [`my_list.h`](my_list.h)/[`my_list_remove_if`](my_list_remove_if.c) | Takes a linked list and removes the nodes that are equal to a reference value. |
 | [`my_split`](my_split.c) | Takes a `string` and trims every section of it based on the control `char`. |
-| [`options`](options.c) | . |
+| [`options`](options.c) | Prints, in an `int` the amount of valid options passed as arguments to the console. |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
 | [`placeholder`](.c) | . |
