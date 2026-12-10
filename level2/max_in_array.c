@@ -1,3 +1,6 @@
+// Retuns the max value from the content of an integer pointer
+// It needs a length value because is not a string (char pointer)
+
 int max(int* tab, unsigned int len)
 {
 	int curr = tab[0], i = 0;

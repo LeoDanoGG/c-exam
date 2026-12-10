@@ -6,7 +6,7 @@ int is_power_of_2(unsigned int n)
 	unsigned int i = 2, base = 2;
 	while (i < n) i *=  base;
 	if (i == n) return 1;
-	return 0;
+	return 0;z
 }
 
 // #include <stdio.h>
