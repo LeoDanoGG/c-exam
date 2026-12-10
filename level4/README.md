@@ -12,4 +12,4 @@
 | [`rev_words`](rev_words.c) | Prints the `string` passed as argument to the console with the words in reverse order (`"Hello world"` -> `"world Hello"`). |
 | [`rotate_string`](rotate_string.c) | Prints the `string` passed as argument to the console putting the forst word at the end (`"Hello pretty world"` -> `"pretty world Hello"`). |
 | [`sort_int_tab`](sort_int_tab.c) | Sorts an amount of integers in ascendent order (`9, 4, 6` -> `4, 6, 9`). |
-| [`placeholder`](.c) | . |
+| [`sort_list`](sort_list.c) | Sorts a linked list of integers based on the return of 'cmp'. |
