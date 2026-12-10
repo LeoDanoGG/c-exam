@@ -10,17 +10,15 @@ int main(int argc, char **argv)
     if (argc == 3)
     {
         char *str1 = argv[1], *str2 = argv[2];
-        int i = 0, j = 0, k = 0;
+        int i = 0, j = 0, printed[256] = {0};
         while (str1[i])
         {
             j = 0;
             while (str2[j] && str1[i] != str2[j]) j++;
-            if (str1[i] == str2[j])
+            if (str1[i] == str2[j] && !printed[(unsigned char)str1[i]])
             {
-                k = 0;
-                while(str1[k] != str1[i] && k < i) k++;
-                if (k == i)
-                    write(1, &str1[i], 1);
+                write(1, &str1[i], 1);
+                printed[(unsigned char)str1[i]] = 1;
             }
             i++;
         }

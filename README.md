@@ -20,10 +20,10 @@ Exercises are organized by difficulty level, following the structure used in the
 
 | Level | Description |
 |:---:|---|
-| [`Level 1`](level1/README.md) | Basic programming concepts and operations. |
-| [`Level 2`](level2/README.md) | String manipulation, arrays and basic algorithms. |
-| [`Level 3`](level3/README.md) | More advanced problem-solving and data manipulation. |
-| [`Level 4`](level4/README.md) | Advanced `C` programming exercises. |
+| [`Level 1`](level1/README.md) | Character-by-character string processing and output with `write`. |
+| [`Level 2`](level2/README.md) | Recreating `libc` string functions, character sets and bitwise operations. |
+| [`Level 3`](level3/README.md) | Number conversions, arithmetic algorithms, dynamic memory and introduction to linked lists. |
+| [`Level 4`](level4/README.md) | Recursion, string splitting, linked list manipulation and 2D arrays. |
 
 *More levels and exercises may be added over time.*
 

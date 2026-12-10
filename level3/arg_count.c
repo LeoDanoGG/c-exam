@@ -12,6 +12,7 @@ static void my_putnbr(long long nbr)
 
 int main(int argc, char **argv)
 {
+    (void) argv;
     my_putnbr(argc - 1);
     return (write(1, "\n", 1), 0);
 }

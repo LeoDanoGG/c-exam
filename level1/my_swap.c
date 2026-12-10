@@ -1,7 +1,5 @@
 // Swaps the values of two integers using pointers
 
-#include <stdio.h>
-
 void	my_swap(int *a, int *b)
 {
 	int c = *a;
@@ -9,6 +7,7 @@ void	my_swap(int *a, int *b)
 	*b = c;
 }
 
+// #include <stdio.h>
 // int	main(void)
 // {
 // 	int a = 5, b = 10;
